@@ -2,11 +2,14 @@
 
 > An open, educational playground for BTC hedging strategies — delta hedging, basis trades, funding capture, protective collars. Vectorized pandas, plottable equity curves, minimal dependencies.
 
-**By [@shakeebshaan](https://github.com/shakeebshaan)** · MIT · Python 3.11+
+[![Stars](https://img.shields.io/github/stars/shakeebshaan/btc-hedge-lab?style=flat-square&color=yellow)](https://github.com/shakeebshaan/btc-hedge-lab/stargazers)
+[![Forks](https://img.shields.io/github/forks/shakeebshaan/btc-hedge-lab?style=flat-square&color=blue)](https://github.com/shakeebshaan/btc-hedge-lab/network/members)
+[![Last Commit](https://img.shields.io/github/last-commit/shakeebshaan/btc-hedge-lab?style=flat-square&color=green)](https://github.com/shakeebshaan/btc-hedge-lab/commits/main)
+![Python](https://img.shields.io/badge/python-3.11+-blue.svg?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-green.svg?style=flat-square)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)
 
-![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
-![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
+**By [@shakeebshaan](https://github.com/shakeebshaan)** · MIT · Python 3.11+
 
 ---
 
